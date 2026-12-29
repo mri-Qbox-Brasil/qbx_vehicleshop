@@ -204,12 +204,14 @@ RegisterNetEvent('qbx_vehicleshop:server:buyShowroomVehicle', function(vehicle)
         return
     end
 
-    DeliverVehicle(player, {
+    if not DeliverVehicle(player, {
         model = vehicle,
         coords = coords,
         amount = vehiclePrice,
         currencyType = currencyType,
-    })
+    }) then
+        ReturnStock(vehicle)
+    end
 end)
 
 ---@param src number

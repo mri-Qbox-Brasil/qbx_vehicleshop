@@ -372,6 +372,8 @@ RegisterNetEvent('qbx_vehicleshop:server:financeVehicle', function(downPayment, 
         },
     }) then
         SetHasFinanced(src, true)
+    else
+        ReturnStock(vehicle)
     end
 end)
 
