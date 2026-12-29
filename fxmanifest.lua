@@ -4,7 +4,7 @@ game 'gta5'
 name 'qbx_vehicleshop'
 description 'Vehicle shop system for Qbox edited by MRI'
 repository 'https://github.com/Qbox-project/qbx_vehicleshop'
-version '2.0.0'
+version '2.0.1'
 
 ox_lib 'locale'
 
