@@ -20,11 +20,17 @@
         "buyertoopoor": "Cumpărătorul nu are suficienți bani",
         "nofinanced": "Nu ai vehicule finanțate",
         "financed": "Acest vehicul este finanțat",
+        "payment_overdue": "O plată pentru acest vehicul este restantă, așa că nu îl poți vinde sau dărui",
         "buyerdeclined": "Jucătorul a refuzat tranzacția",
+        "buyer_no_answer": "Jucătorul nu a răspuns la oferta ta",
         "selftransfer": "Nu poți transfera către tine însuți",
+        "sale_changed": "Vânzarea a fost anulată deoarece ceva s-a schimbat după ofertă",
+        "delivery_failed": "Vehiculul nu a putut fi livrat",
+        "delivery_refunded": "Vehiculul nu a putut fi livrat, așa că ți-ai primit banii înapoi",
+        "delivery_depot": "Vehiculul nu a putut fi livrat, dar îți aparține. Îl poți ridica de la depozit",
         "sale_timeout": "Așteaptă un timp înainte de a tranzacționa vehiculul",
         "notallowed": "Nu ai voie să achiziționezi acest model de vehicul",
-        "no_clear_spawn": "No spawn area found for vehicle."
+        "no_clear_spawn": "Nu s-a găsit niciun loc liber pentru vehicul."
     },
     "success": {
         "purchased": "Felicitări pentru achiziția ta!",

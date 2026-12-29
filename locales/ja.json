@@ -20,8 +20,14 @@
         "buyertoopoor": "購入者のお金が足りません",
         "nofinanced": "ローン中の車両がありません",
         "financed": "この車はローン中です",
+        "payment_overdue": "この車両は支払い期限を過ぎているため、売却も譲渡もできません",
         "buyerdeclined": "プレイヤーがトランザクションを拒否しました",
+        "buyer_no_answer": "プレイヤーから取引の返答がありませんでした",
         "selftransfer": "自分自身には譲渡できません",
+        "sale_changed": "提示後に状況が変わったため、売買は中止されました",
+        "delivery_failed": "車両を納車できませんでした",
+        "delivery_refunded": "車両を納車できなかったため、代金を返金しました",
+        "delivery_depot": "車両を納車できませんでしたが、所有権はあなたにあります。保管所で受け取れます",
         "sale_timeout": "車両を取引するには少し待ってください",
         "notallowed": "この車両モデルを購入することはできません",
         "no_clear_spawn": "車両のスポーン場所が見つかりません。"
@@ -31,8 +37,8 @@
         "earned_commission": "手数料として $ %s を獲得しました",
         "gifted": "車両を贈りました",
         "received_gift": "車両を贈られました",
-        "soldfor": "車両を $",
-        "boughtfor": "車両を $"
+        "soldfor": "車両を売却しました。価格：$",
+        "boughtfor": "車両を購入しました。価格：$"
     },
     "menus": {
         "vehHeader_header": "車両オプション",

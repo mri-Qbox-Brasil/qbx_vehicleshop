@@ -20,8 +20,14 @@
     "buyertoopoor": "Alıcının yeterli parası yok",
     "nofinanced": "Finanse edilmiş aracın yok",
     "financed": "Bu araç finanse edilmiş",
+    "payment_overdue": "Bu aracın ödemesi gecikmiş, bu yüzden onu satamaz veya hediye edemezsin",
     "buyerdeclined": "Oyuncu işlemi reddetti",
+    "buyer_no_answer": "Oyuncu teklifine cevap vermedi",
     "selftransfer": "Kendine transfer yapamazsın",
+    "sale_changed": "Tekliften sonra bir şeyler değiştiği için satış iptal edildi",
+    "delivery_failed": "Araç teslim edilemedi",
+    "delivery_refunded": "Araç teslim edilemedi, paran iade edildi",
+    "delivery_depot": "Araç teslim edilemedi ama artık senin. Depodan teslim alabilirsin",
     "sale_timeout": "Aracını takas etmeden önce bir süre bekle",
     "notallowed": "Bu araç modelini satın alma iznin yok",
     "no_clear_spawn": "Araç için uygun spawn alanı bulunamadı"
@@ -31,8 +37,8 @@
     "earned_commission": "Komisyon olarak $%s kazandın",
     "gifted": "Aracını hediye ettin",
     "received_gift": "Sana hediye olarak bir araç verildi",
-    "soldfor": "Aracını $'ya sattın",
-    "boughtfor": "Bir aracı $'ya satın aldın"
+    "soldfor": "Aracını sattın. Fiyat: $",
+    "boughtfor": "Bir araç satın aldın. Fiyat: $"
   },
   "menus": {
     "vehHeader_header": "Araç Seçenekleri",

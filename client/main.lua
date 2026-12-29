@@ -606,19 +606,22 @@ RegisterNetEvent('qbx_vehicleshop:client:swapVehicle', function(data)
 
     dataTargetVehicle.vehicle = data.toVehicle
     vehPoint.model = data.toVehicle
-    if vehPoint.currentDistance <= vehPoint.distance then
+    if vehPoint.currentDistance then
         vehPoint:onExit()
         vehPoint:onEnter()
     end
 end)
 
+local tradeRequests = 0
+
 local function confirmTrade(confirmationText)
     local accepted
+    tradeRequests += 1
 
     exports.npwd:createSystemNotification({
-        uniqId = "vehicleShop:confirmTrade",
+        uniqId = ('vehicleShop:confirmTrade:%s'):format(tradeRequests),
         content = confirmationText,
-        secondary = "Confirm Trade",
+        secondaryTitle = 'Confirm Trade',
         keepOpen = true,
         duration = 10000,
         controls = true,
@@ -630,7 +633,7 @@ local function confirmTrade(confirmationText)
         end,
     })
 
-    while not accepted do
+    while accepted == nil do
         Wait(100)
     end
 
@@ -640,7 +643,7 @@ end
 lib.callback.register('qbx_vehicleshop:client:confirmFinance', function(financeData)
     local alert = lib.alertDialog({
         header = locale('general.financed_vehicle_header'),
-        content = locale('general.financed_vehicle_warning', lib.math.groupdigits(financeData.balance), lib.math.groupdigits(financeData.paymentamount), financeData.timer),
+        content = locale('general.financed_vehicle_warning', lib.math.groupdigits(financeData.balance), financeData.paymentsleft, financeData.timer),
         centered = true,
         cancel = true,
         labels = {
@@ -680,7 +683,7 @@ CreateThread(function()
                     {
                         name = 'showFinanceMenu',
                         icon = 'fas fa-money-check',
-                        label = locale('menus.finance_menu'),
+                        label = locale('menus.target_showFinanceMenu'),
                         onSelect = function()
                             showFinancedVehiclesMenu()
                         end

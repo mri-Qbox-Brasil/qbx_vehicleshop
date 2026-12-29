@@ -14,19 +14,18 @@
 ---@field balance number
 ---@field paymentsLeft integer
 
----@class InsertVehicleEntityRequest
----@field citizenId string
----@field model string
-
 ---@class VehicleFinanceServer
 ---@field balance number
 ---@field payment number
 ---@field paymentsLeft integer
 ---@field timer number
 
----@class InsertVehicleEntityWithFinanceRequest
----@field insertVehicleEntityRequest InsertVehicleEntityRequest
----@field vehicleFinance VehicleFinanceServer
+---@class VehiclePurchase
+---@field model string
+---@field coords vector4
+---@field amount number paid so far
+---@field currencyType 'cash'|'bank'
+---@field finance VehicleFinanceServer?
 
 ---@class VehicleFinancingEntity
 ---@field vehicleId integer
@@ -34,11 +33,25 @@
 ---@field paymentamount number
 ---@field paymentsleft integer
 ---@field financetime number
+---@field timer integer? minutes until the next payment is due
 
 ---A `vehicle_financing` row joined with its corresponding `player_vehicles` row.
 ---@class JoinedVehicleFinancingEntity : VehicleFinancingEntity
 ---@field id integer
 ---@field plate string
+
+---@class VehicleTransfer
+---@field sellerSource integer
+---@field sellerCitizenId string
+---@field buyerSource integer
+---@field buyerCitizenId string
+---@field amount integer
+---@field row PlayerVehicle
+---@field finance VehicleFinancingEntity?
+---@field paymentDueAt integer? unix time
+---@field vehicle integer entity
+---@field model integer
+---@field plate string plate of the entity
 
 ---@class DealershipZone -- Zone definition for dealership
 ---@field shape vector3[] -- poly zone points. All Z values should be the same
