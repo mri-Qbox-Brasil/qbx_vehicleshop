@@ -122,19 +122,6 @@ function PayCharacter(citizenid, currencyType, amount, reason)
     return true
 end
 
-function RemoveCoins(src, amount, reason)
-    local player = exports.qbx_core:GetPlayer(src)
-
-    local currencyType = 'coin'
-
-    if not currencyType then
-        exports.qbx_core:Notify(src, locale('error.notenoughcoin'), 'error')
-        return false
-    end
-
-    return config.removePlayerFunds(player, currencyType, amount, reason)
-end
-
 ---@param spawns vector4[]
 ---@return vector4 | nil
 function GetClearSpawnArea(spawns)

@@ -6,7 +6,6 @@ end
 
 local config = require 'config.client'
 local sharedConfig = require 'config.shared'
-local vehiclesMenu = GetVehiclesFromServer()
 local VEHICLES = lib.callback.await('qbx_vehicleshop:server:getVehicles', false) --exports.qbx_core:GetVehiclesByName()
 local VEHICLES_HASH = exports.qbx_core:GetVehiclesByHash()
 

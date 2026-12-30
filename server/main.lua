@@ -5,7 +5,6 @@ assert(lib.checkDependency('qbx_vehicles', '1.4.1'), 'qbx_vehicles v1.4.1 or hig
 local config = require 'config.server'
 local sharedConfig = require 'config.shared'
 local financeStorage = require 'server.storage'
-COREVEHICLES = exports.qbx_core:GetVehiclesByName()
 local saleTimeout = {}
 local testDrives = {}
 local managedTestDriveAuthorizations = {}
